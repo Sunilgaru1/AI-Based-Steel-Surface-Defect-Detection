@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Based Steel Surface Defect Detection
 
 A baseline image-classification project using a convolutional neural network
@@ -50,3 +51,7 @@ python predict.py path/to/steel_image.jpg
 Do not report accuracy until you have actually trained and evaluated the model.
 This baseline is image classification, not pixel-level defect segmentation or
 industrial-grade inspection.
+=======
+# AI-Based-Steel-Surface-Defect-Detection
+CNN-based steel surface defect classification using TensorFlow and Keras.
+>>>>>>> 103c53c1f1ce463308caba7b1c0f0466ef8a4b51
